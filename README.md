@@ -43,7 +43,7 @@
 
 ## 更新记录
 
-- **v1.5.3**（2026-12-04）：修正版本号显示，更新红果短剧系列并新增两款短剧应用。
+- **v1.5.3**（2026-12-05）：修正版本号显示，短剧分类按更新与热度重新筛选，全部支持镜像加速。
 
 ## 截图
 
@@ -58,7 +58,7 @@
 
 ## 推荐应用
 
-商店现已收录 **151 款**电视应用，均为开源或社区维护作品，大致分影视、直播、音乐、工具四大类，按各自项目说明使用。
+商店现已收录 **147 款**电视应用，均为开源或社区维护作品，大致分影视、直播、音乐、工具四大类，按各自项目说明使用。
 
 优先推荐 MYTV家族系列 5 款——myDV、myMusic、myHotpot、mytv直播壳、myBV，作者 [mytv-android](https://github.com/mytv-android)。其余推荐：短剧之家（[jackherex](https://github.com/jackherex/duanjuzhijia-down-tv)）、Aerial（[pengchujin](https://github.com/pengchujin/aerial-tv)）。
 
