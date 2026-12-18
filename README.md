@@ -43,7 +43,7 @@
 
 ## 更新记录
 
-- **v1.5.9**（2026-12-19）：修复下载安装与进度提示，优化商店显示与已装识别，升级直播和 MY 家族推送，影视源更新并提升去广告。
+- **v1.5.9**（2026-12-19）：优化开源应用商店排序与下载链接，标注仅手机端应用，改进源推送方式。
 
 ## 截图
 
@@ -58,7 +58,7 @@
 
 ## 推荐应用
 
-商店现已收录 **147 款**电视应用，均为开源或社区维护作品，大致分影视、直播、音乐、工具四大类，按各自项目说明使用。
+商店现已收录 **129 款**电视应用，均为开源或社区维护作品，大致分影视、直播、音乐、工具四大类，按各自项目说明使用。
 
 优先推荐 MYTV家族系列 5 款——myDV、myMusic、myHotpot、mytv直播壳、myBV，作者 [mytv-android](https://github.com/mytv-android)。其余推荐：短剧之家（[jackherex](https://github.com/jackherex/duanjuzhijia-down-tv)）、Aerial（[pengchujin](https://github.com/pengchujin/aerial-tv)）。
 
