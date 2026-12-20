@@ -31,7 +31,7 @@
 - **垃圾清理**：一键清理电视垃圾，还支持按需停用系统预装。
 - **设置 / 性能天梯**：设备信息、芯片性能天梯、字体大小等；关于页看版本与更新。
 
-正式版要求安卓 5.0（API 21）及以上，兼容电视、盒子与手机，自动识别设备与 32/64 位架构。
+正式版要求安卓 5.0（API 21）及以上，稳定支持到安卓 14，兼容电视、盒子与手机，自动识别设备与 32/64 位架构。
 
 极简桌面基于 [Clean Your TV](https://github.com/Gathin23/cleanyourtv) 二次开发，详见[致谢](#致谢)。
 
@@ -68,7 +68,7 @@
 
 商店现已收录 **124 款**电视应用，均为开源或社区维护作品，大致分影视、直播、音乐、工具四大类，按各自项目说明使用。
 
-优先推荐 MYTV家族系列 5 款——myDV、myMusic、myHotpot、mytv直播壳、myBV，作者 [mytv-android](https://github.com/mytv-android)。其余推荐：短剧之家（[jackherex](https://github.com/jackherex/duanjuzhijia-down-tv)）、Aerial（[pengchujin](https://github.com/pengchujin/aerial-tv)）。
+优先推荐 MYTV家族系列 5 款——myDV、myMusic、myHotpot、mytv直播壳、myBV，作者 [mytv-android](https://github.com/mytv-android)。
 
 除上面点名的这几款，其余应用都已收纳在易用TV助手的开源应用商店里。装好应用后进「开源应用商店」，按分类挑、点一下就下载安装，不用另外去找安装包。
 
