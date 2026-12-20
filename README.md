@@ -37,7 +37,7 @@
 
 ## 下载
 
-短链 <https://clck.ru/3WbUJx>　GitHub <https://github.com/pangtugg/easytv-partner>
+短链 <https://tinyurl.com/23ekhqet>　GitHub <https://github.com/pangtugg/easytv-partner>
 
 使用帮助：[docs/使用帮助.md](docs/使用帮助.md)（各模块干嘛用、怎么点进去用）
 
