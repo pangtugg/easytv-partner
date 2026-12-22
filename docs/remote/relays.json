@@ -1,20 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-22",
   "source": "https://git.hiwiki.org/data/mirror-speeds.json",
   "relays": [
-    {
-      "url": "https://777.z321.cc.cd/"
-    },
-    {
-      "url": "https://xsadwsd.kdns.fr/"
-    },
-    {
-      "url": "https://gg.z321.cc.cd/"
-    },
-    {
-      "url": "https://ghproxy.felicity.land/"
-    },
     {
       "url": "https://gh-proxy.com/"
     },
@@ -22,13 +10,22 @@
       "url": "https://fastgit.cc/"
     },
     {
-      "url": "https://git.yylx.win/"
+      "url": "https://ghproxy.felicity.land/"
     },
     {
       "url": "https://cdn.akaere.online/"
     },
     {
+      "url": "https://gg.z321.cc.cd/"
+    },
+    {
       "url": "https://ghfast.top/"
+    },
+    {
+      "url": "https://xsadwsd.kdns.fr/"
+    },
+    {
+      "url": "https://777.z321.cc.cd/"
     }
   ]
 }
