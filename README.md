@@ -1,6 +1,14 @@
 # 易用TV助手
 
-大字九宫格、遥控器按一按就能用，不注册、不弹广告、不偷偷上传。让不会折腾电子产品的人，也能把电视用明白。
+<p align="center">
+  <img src="docs/images/brand-icon.png" width="160" alt="易用TV助手">
+</p>
+
+> ⚠️ **本项目与本页收录的所有软件，均仅供学习研究，不做商用。**
+
+## 为什么做
+
+让不会折腾电子产品的人，也能把电视用明白。大字九宫格、遥控器按一按就能用，不注册、不弹广告、不偷偷上传。
 
 ## 主要功能
 
@@ -13,11 +21,18 @@
 - **垃圾清理**：一键清理电视垃圾，支持停用系统预装。
 - **设置 / 性能天梯**：设备信息、芯片性能天梯、字体大小；关于页看版本与更新。
 
-一个安装包兼容安卓 5.0 以上的电视、盒子与手机，自动识别设备与 32/64 位架构。
+## 版本怎么选
+
+- **正式版**：安卓 5.0 以上，运存 3GB 以上更流畅，约 8.5 MB。
+- **精简版**：安卓 2.3 以上，给老电视、老盒子用；界面和功能一样，去掉动效，约 0.55 MB。
+
+看「设置 → 设备信息」，运存 2GB 及以下装精简版。老设备装正式版会卡或装不上。
 
 ## 下载
 
 短链 <https://tinyurl.com/23ekhqet>　GitHub <https://github.com/pangtugg/easytv-partner>
+
+使用帮助：[docs/使用帮助.md](docs/使用帮助.md)（各模块干嘛用、怎么点进去用）
 
 ## 更新记录
 
@@ -27,19 +42,29 @@
 
 | | |
 |---|---|
-| ![主界面](docs/images/01_home.png) | ![应用更新](docs/images/07_update.png) |
-| 主界面 | 应用更新 |
-| ![应用推荐](docs/images/08_rec.png) | ![工具箱](docs/images/09_tools.png) |
-| 应用推荐 | 工具箱 |
-| ![清理安装包](docs/images/10_clean.png) | |
-| 清理安装包 | |
+| ![主界面](docs/images/01_home.png) | ![开源应用商店](docs/images/14_store.png) |
+| 主界面 | 开源应用商店 |
+| ![设置](docs/images/11_settings.png) | ![性能天梯](docs/images/13_perf.png) |
+| 设置 | 性能天梯 |
+| ![垃圾清理](docs/images/10_clean.png) | ![关于](docs/images/12_about.png) |
+| 垃圾清理 | 关于 |
 
 ## 推荐应用
 
-内置商店收录国内电视应用和海外开源项目，详见易用TV助手内置商店。重点推荐 MYTV 家族（mytv-android 作者出的 myDV、myMusic、myHotpot、mytv电视直播、myBV）。
+内置商店收录国内电视应用和海外开源项目，详见易用TV助手内置商店。
+
+重点推荐 MYTV 家族（作者：[mytv-android](https://github.com/mytv-android)）：
+- myBox：影视点播、直播、磁力 BT，带媒体库投屏
+- myDV：电视刷抖音
+- myMusic：电视听歌，榜单歌单都能搜
+- myHotpot：短剧播放器，打开就有剧
+- mytv 直播壳：直播壳，要自己填源
+- myBV：B 站电视端，弹幕收藏都能用
+
+其余推荐的 100 多类应用请详见易用TV助手
 
 ## 反馈与授权
 
 抖音 8700251，或 [Issues](https://github.com/pangtugg/easytv-partner/issues)。
 
-[Apache 2.0](LICENSE)，另加两条：只供学习研究，禁商用；二次分发须署名「易用TV助手 / INTJ胖兔 / 抖音 8700251」。
+[Apache 2.0](LICENSE)，另加两条：只供学习研究，禁商用；二次分发须署名「易用TV助手 / 胖兔 / 抖音 8700251」。
