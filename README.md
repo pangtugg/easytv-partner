@@ -25,14 +25,8 @@
 
 ## 截图
 
-| | |
-|---|---|
-| ![主界面](docs/images/01_home.png) | ![应用更新](docs/images/07_update.png) |
-| 主界面 | 应用更新 |
-| ![应用推荐](docs/images/08_rec.png) | ![工具箱](docs/images/09_tools.png) |
-| 应用推荐 | 工具箱 |
-| ![清理安装包](docs/images/10_clean.png) | |
-| 清理安装包 | |
+<img src="docs/images/01_home.png" alt="主界面" width="400"/>
+<img src="docs/images/07_update.png" alt="应用更新" width="400"/>
 
 ## 推荐应用
 
